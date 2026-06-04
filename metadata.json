@@ -1,0 +1,6 @@
+{
+  "name": "Hospital Resource & Insurance Cov Aggregator",
+  "description": "A 5th Normal Form (5NF) relational database model simulator and search tool for hospital treatments and insurance acceptance, featuring interactive schema diagrams.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
